@@ -34,12 +34,12 @@ const Navbar = () => {
                 Add Car
               </Link>
             </li>
-{/* 
+
             <li className="nav-item">
               <Link className="nav-link" to="/cars">
                 View Cars
               </Link>
-            </li> */}
+            </li>
 
           </ul>
 
