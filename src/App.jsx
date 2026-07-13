@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import AddCar from "./components/AddCar";
+import ViewCars from "./components/ViewCars";
 
 function App() {
   return (
@@ -15,7 +16,7 @@ function App() {
 
         <Route path="/add-car" element={<AddCar/>} />
 
-        {/* <Route path="/cars" element={<ViewCars />} /> */}
+        <Route path="/cars" element={<ViewCars/>} />
 
       </Routes>
 
