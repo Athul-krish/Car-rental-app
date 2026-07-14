@@ -33,13 +33,13 @@ const AddCar = () => {
           registration_number: "",
           brand: "",
           model: "",
-          vehicle_type: "Hatchback",
-          fuel_type: "Petrol",
-          transmission: "Manual",
+          vehicle_type: "",
+          fuel_type: "",
+          transmission: "",
           seating_capacity: "",
           rent_per_day: "",
           city: "",
-          availability_status: "Available",
+          availability_status: "",
         });
       })
       .catch((error) => {
